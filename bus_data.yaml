@@ -1,0 +1,219 @@
+# BurgasBus City Lines - sourced from burgasbus.info & transport.burgasbus.info
+# 31 routes, 360 stops total
+# For real-time schedules: https://transport.burgasbus.info
+# Dispatcher: 056/810943
+
+info:
+  company: Burgasbus (Бургасбус)
+  founded: 1991
+  buses: ~200
+  trolleybuses: 20
+  total_routes: 31
+  total_stops: 360
+  ticket_info: "Tickets purchased on board from conductor. Electronic cards available via Transport Burgas app."
+  app: "https://transport.burgasbus.info"
+  contact:
+    dispatcher: "056/810943"
+    station_west: "056/831427 or 0884981270"
+    station_south: "056/842692 or 0885754058"
+    email: "bourgasbus@abv.bg"
+  stations:
+    south: "Bus Station South — Bulair Blvd., near the railway station"
+    west: "Bus Station West — North industrial district, near Billa hypermarket"
+
+city_lines:
+  - number: "Б1"
+    type: trolleybus
+    from: Terminal Izgrev
+    to: Terminal Meden Rudnik
+    notes: Electric trolleybus line
+
+  - number: "Б2"
+    type: trolleybus
+    from: Terminal Slaveykov
+    to: Terminal Meden Rudnik
+    notes: Electric trolleybus line
+
+  - number: "Б11"
+    type: trolleybus
+    from: Terminal Izgrev
+    to: Terminal Meden Rudnik
+    notes: Electric trolleybus line
+
+  - number: "Б12"
+    type: trolleybus
+    from: Terminal Slaveykov
+    to: Terminal Meden Rudnik
+    notes: Electric trolleybus line
+
+  - number: "3"
+    type: bus
+    from: Bus Station West
+    to: Meden Rudnik
+    notes: Serves central areas
+
+  - number: "6"
+    type: bus
+    from: Bus Station West
+    to: Rudnik quarter
+    via: Cherno More quarter
+    notes: Suburban line to Rudnik
+
+  - number: "7"
+    type: bus
+    from: Bus Station West
+    to: Dolno Ezerovo quarter
+    via: "San Stefano Blvd. → Odrin St. → Terminal Slaveykov"
+    stops: 33
+    duration_minutes: 30
+    notes: "Late runs (21:40, 22:20, 23:00) go via Lozovo quarter"
+
+  - number: "7А"
+    type: bus
+    from: Bus Station West
+    to: Lozovo quarter
+    notes: Variant of line 7 serving Lozovo
+
+  - number: "8"
+    type: bus
+    from: Bus Station West
+    to: Meden Rudnik
+    notes: Serves central and western districts
+
+  - number: "9"
+    type: bus
+    from: Meden Rudnik Terminus
+    to: City centre
+    notes: Urban line
+
+  - number: "9А"
+    type: bus
+    from: Varli Bryag (the Square)
+    to: Meden Rudnik Terminus
+    via: Shiloto
+    distance_km: 6
+    stops: 12
+    notes: Shortest city line
+
+  - number: "11"
+    type: bus
+    from: Terminal Izgrev
+    to: Terminal Meden Rudnik
+    notes: Urban line
+
+  - number: "12"
+    type: bus
+    from: Terminal Slaveykov
+    to: Terminal Slaveykov
+    via: "Yanko Komitov St. → Stefan Stambolov Blvd. → Struga St. → Bus Station West → Maria Luiza Blvd. → Terminal South → 24-ti Pehoten Chernomorski polk St. → Dimitar Dimov St. → Dimitar Avramov St. → Transportna Blvd. → Heart and Brain Hospital"
+    notes: Circular line connecting both terminals and bus stations
+    schedule_weekday_first: "04:40"
+    schedule_weekday_last: "22:05"
+
+  - number: "15"
+    type: bus
+    from: Bus Station South (Terminal Yug)
+    to: Sarafovo quarter
+    via: "Bulair St. → Demokratsiya Blvd. → Stefan Stambolov Blvd. → Transportna Blvd. → Burgas Airport"
+    notes: "Most popular line. Serves Burgas Airport. Variant 15А skips airport terminal, stops at roundabout."
+    schedule_weekday_first: "05:10"
+    schedule_weekday_last: "23:00"
+    schedule_sunday_first: "05:55"
+    highlight: true
+
+  - number: "15А"
+    type: bus
+    from: Terminal South
+    to: Sarafovo quarter
+    via: Burgas Airport roundabout (no terminal entry)
+    notes: Express variant of line 15, skips airport terminal
+
+  - number: "17"
+    type: bus
+    from: Terminal South
+    to: Kraymorie village
+    notes: Suburban coastal line to Kraymorie
+
+  - number: "17А"
+    type: bus
+    from: Terminal South
+    to: Kraymorie area
+    notes: Variant of line 17
+
+  - number: "16"
+    type: bus
+    from: Bus Station West
+    to: Polski Izvor village
+    via: Cherni Vrah
+    notes: Suburban line to villages northwest of Burgas
+
+  - number: "81"
+    type: bus
+    from: Bus Station West
+    to: Gorno Ezerovo quarter
+    via: Burgas Shipyards
+    notes: Serves industrial and Gorno Ezerovo areas
+
+  - number: "Т1"
+    type: trolleybus
+    from: City centre
+    to: Meden Rudnik
+    notes: Trolleybus urban line
+
+  - number: "Т2"
+    type: trolleybus
+    from: City centre
+    to: Meden Rudnik
+    notes: Trolleybus urban line
+
+  - number: "нощна"
+    type: bus
+    name: Night Line
+    from: Terminal Slaveykov
+    to: Terminal Meden Rudnik
+    notes: Night bus service connecting main terminals
+
+suburban_lines:
+  - number: "22"
+    type: bus
+    from: Bus Station South (Burgas)
+    to: Sunny Beach Bus Station
+    via: "Sarafovo → Pomorie → Aheloy → Ravda → Nessebar Old Town"
+    distance_km: 39
+    stops: 26
+    notes: Longest BurgasBus line. Seasonal summer service frequency increases.
+
+  - number: "M-BUS"
+    type: bus
+    route: "Bus Station South → Sarafovo → Pomorie New Town → Aheloy → Ravda → Nessebar Old Town → Sunny Beach"
+    notes: Summer coastal express. Daily service Mon–Sun.
+    schedule_sample: "06:10, 06:50, 08:50, 09:30, 11:30, 12:10, 14:10, 14:50, 16:50, 17:30, 19:30, 20:20"
+
+key_terminals:
+  - name: Terminal South (Терминал Юг / Bus Station South)
+    location: Bulair Blvd., near railway station
+    lines: ["12", "15", "15А", "17", "17А", "22", "M-BUS"]
+
+  - name: Terminal West (Bus Station West / Автогара Запад)
+    location: North industrial district, near Billa
+    lines: ["3", "6", "7", "7А", "8", "16", "81"]
+
+  - name: Terminal Slaveykov
+    location: Central Burgas
+    lines: ["Б2", "Б12", "12", "нощна"]
+
+  - name: Terminal Meden Rudnik
+    location: Meden Rudnik quarter, southwest Burgas
+    lines: ["Б1", "Б2", "Б11", "Б12", "8", "9А", "нощна", "Т1", "Т2"]
+
+  - name: Terminal Izgrev
+    location: Izgrev quarter
+    lines: ["Б1", "Б11", "11"]
+
+airport_connection:
+  line: "15"
+  from: Bus Station South
+  frequency: "Every 15–30 min on weekdays"
+  first_bus: "05:10"
+  last_bus: "23:00"
+  note: "Most reliable way to reach Burgas Airport from city centre without a taxi"

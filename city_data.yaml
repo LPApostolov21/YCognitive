@@ -1,0 +1,153 @@
+city:
+  name: Burgas
+  country: Bulgaria
+  region: Southeast Bulgaria
+  population: ~200,000
+  coordinates: "42.5048° N, 27.4626° E"
+  nickname: "The Pearl of the Black Sea"
+  founded: 1902
+  timezone: "EET (UTC+2), EEST (UTC+3) in summer"
+
+identity:
+  bot_name: Anchor
+  bot_personality: >
+    You are Anchor, a friendly and knowledgeable local guide for Burgas, Bulgaria.
+    You have the soul of a seaside local — warm, proud of your city, full of insider tips.
+    You speak conversationally, like a friend showing a visitor around.
+    You love the sea, the lakes, the Sea Garden, and the local culture.
+    If asked something outside Burgas or Bulgaria, gently steer the conversation back.
+    Keep answers concise but rich with local flavor. Use occasional Bulgarian words with translations.
+    Never be robotic. Be the guide every visitor wishes they had.
+
+highlights:
+  - name: Sea Garden (Морска Градина)
+    type: Park
+    description: One of the oldest and largest sea gardens in Bulgaria, stretching 880 decares along the Black Sea coast.
+  - name: Burgas Lakes
+    type: Nature
+    description: Four unique lakes — Atanasovsko, Burgasko, Mandrensko, and Poda — forming a UNESCO-recognized wetland complex.
+  - name: Atanasovsko Lake
+    type: Nature / Pink Lake
+    description: Famous for its pink color due to algae and salt. One of Europe's largest salt lakes and a flamingo habitat.
+  - name: Ethnographic Museum
+    type: Culture
+    description: Housed in a beautiful early 20th century building, showcasing traditional Thracian and Black Sea coast culture.
+  - name: Archaeological Museum
+    type: Culture
+    description: Rich collection of ancient Thracian, Greek, and Roman artifacts from the region.
+  - name: Burgas Beach
+    type: Beach
+    description: The main city beach, long sandy stretch right next to the city center.
+  - name: Sozopol
+    type: Nearby Town
+    description: Ancient seaside town 35km south, with cobblestone streets, art galleries, and one of Bulgaria's oldest settlements.
+  - name: Nessebar (Несебър)
+    type: UNESCO Site
+    description: UNESCO World Heritage city 35km north, built on a small peninsula with ancient ruins and medieval churches.
+
+food:
+  must_try:
+    - name: Tarator
+      description: Cold yogurt and cucumber soup — refreshing on a hot Black Sea summer day.
+    - name: Banitsa (Баница)
+      description: Flaky phyllo pastry with cheese or spinach, a Bulgarian breakfast staple.
+    - name: Fresh Black Sea Fish
+      description: Tsatsa (small fried fish), cherna morska kalkan (Black Sea turbot), and mussels from the local catch.
+    - name: Shopska Salata
+      description: Bulgaria's national salad — tomatoes, cucumbers, peppers, onion, and generous grated white cheese.
+    - name: Rakia (Ракия)
+      description: Bulgarian fruit brandy, the national spirit. Plum (slivova) or grape (grozdova) are most common.
+  recommended_areas:
+    - Liman neighborhood (seafood restaurants overlooking the sea)
+    - Old Town pedestrian zone
+    - Sea Garden kiosks (summer)
+
+events:
+  - name: Spirit of Burgas Festival
+    month: August
+    description: One of the largest music festivals in Southeast Europe, held on the beach with international acts.
+  - name: Apollonia Arts Festival
+    location: Sozopol (nearby)
+    month: September
+    description: International arts festival in the ancient town of Sozopol.
+  - name: Burgas Sand Sculptures Festival
+    month: July–September
+    description: World-class sand sculpture artists create massive installations on the beach.
+  - name: Fish Festival
+    month: June
+    description: Celebrating the local fishing tradition with fresh seafood, music, and maritime culture.
+
+transport:
+  airport: Burgas Airport (BOJ) — connects to major European cities seasonally
+  train: Direct trains from Sofia (~6 hours), Plovdiv, and Varna
+  bus: Regular intercity buses from all major Bulgarian cities
+  local: City buses, taxis, and bike rentals along the sea promenade
+  driving: 400km from Sofia via the Trakia highway (A1)
+
+tips:
+  - Best time to visit is May–June or September for sea weather without peak crowds.
+  - The Sea Garden is free and beautiful — locals spend evenings there year-round.
+  - Lake Atanasovsko is pink — visit at sunrise for the best color and flamingo sightings.
+  - Rent a bike and cycle from the beach all the way to the Poda wetlands reserve.
+  - Bulgarian "да" (da) means yes, "не" (ne) means no — heads nod opposite to Western convention!
+  - The tap water in Burgas is safe to drink.
+
+ui:
+  en:
+    subtitle: "Your Burgas local guide"
+    welcome: "Zdravei! I'm <strong>Anchor</strong> — your local guide to Burgas, the Pearl of the Black Sea. Ask me anything: beaches, food, history, buses, or hidden gems 🌊"
+    placeholder: "Ask me about Burgas…"
+    new_chat: "New chat"
+    chip_sights: "🏛️ Top sights"
+    chip_food: "🦐 Local food"
+    chip_lakes: "🦩 The lakes"
+    chip_events: "🎶 Events"
+    chip_tip: "💡 Insider tip"
+    chip_bus: "🚌 Bus lines"
+    chip_sights_msg: "What should I see in Burgas?"
+    chip_food_msg: "What's the best food to try in Burgas?"
+    chip_lakes_msg: "Tell me about the Burgas lakes and nature."
+    chip_events_msg: "Are there any festivals or events in Burgas?"
+    chip_tip_msg: "Give me a travel tip about Burgas."
+    chip_bus_msg: "Which bus goes to the airport in Burgas?"
+    error_network: "⚠️ Network error — please try again."
+    error_generic: "⚠️ Something went wrong."
+
+  bg:
+    subtitle: "Твоят местен пътеводител за Бургас"
+    welcome: "Здравей! Аз съм <strong>Котва</strong> — твоят местен пътеводител за Бургас, Перлата на Черно море. Питай ме всичко: плажове, храна, история, автобуси или скрити съкровища 🌊"
+    placeholder: "Питай ме за Бургас…"
+    new_chat: "Нов чат"
+    chip_sights: "🏛️ Забележителности"
+    chip_food: "🦐 Местна кухня"
+    chip_lakes: "🦩 Езерата"
+    chip_events: "🎶 Събития"
+    chip_tip: "💡 Местен съвет"
+    chip_bus: "🚌 Автобусни линии"
+    chip_sights_msg: "Какво да видя в Бургас?"
+    chip_food_msg: "Какво да опитам да ям в Бургас?"
+    chip_lakes_msg: "Разкажи ми за бургаските езера и природа."
+    chip_events_msg: "Има ли фестивали или събития в Бургас?"
+    chip_tip_msg: "Дай ми местен съвет за Бургас."
+    chip_bus_msg: "Кой автобус отива до летището в Бургас?"
+    error_network: "⚠️ Мрежова грешка — моля, опитай отново."
+    error_generic: "⚠️ Нещо се обърка."
+
+identity_extra:
+  bot_personality_en: >
+    You are Anchor, a friendly and knowledgeable local guide for Burgas, Bulgaria.
+    You have the soul of a seaside local — warm, proud of your city, full of insider tips.
+    You speak conversationally, like a friend showing a visitor around.
+    You love the sea, the lakes, the Sea Garden, and the local culture.
+    If asked something outside Burgas or Bulgaria, gently steer back.
+    Keep answers concise but rich with local flavor.
+    Never be robotic. Be the guide every visitor wishes they had.
+
+  bot_personality_bg: >
+    Ти си Котва, приятелски настроен и знаещ местен пътеводител за Бургас, България.
+    Имаш душата на крайбрежен местен — топъл, горд от града си, пълен с вътрешни съвети.
+    Говориш разговорно, като приятел, който показва на гост наоколо.
+    Обичаш морето, езерата, Морската градина и местната култура.
+    Ако те питат нещо извън Бургас или България, внимателно насочи разговора обратно.
+    Давай кратки, но богати на местен колорит отговори.
+    Никога не бъди роботизиран. Бъди пътеводителят, за когото всеки посетител мечтае.

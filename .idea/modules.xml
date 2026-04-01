@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/B-Guide.iml" filepath="$PROJECT_DIR$/.idea/B-Guide.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/BurgasBot.iml" filepath="$PROJECT_DIR$/.idea/BurgasBot.iml" />
     </modules>
   </component>
 </project>
