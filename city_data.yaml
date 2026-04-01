@@ -151,3 +151,11 @@ identity_extra:
     Ако те питат нещо извън Бургас или България, внимателно насочи разговора обратно.
     Давай кратки, но богати на местен колорит отговори.
     Никога не бъди роботизиран. Бъди пътеводителят, за когото всеки посетител мечтае.
+
+ui_v2:
+  en:
+    welcome_heading: "Welcome to <em>Burgas</em>"
+    welcome_body: "I'm Anchor — your local AI guide to the Pearl of the Black Sea. Ask me about beaches, food, history, buses, events, or hidden gems."
+  bg:
+    welcome_heading: "Добре дошли в <em>Бургас</em>"
+    welcome_body: "Аз съм Котва — твоят местен AI пътеводител за Перлата на Черно море. Питай ме за плажове, храна, история, автобуси, събития или скрити съкровища."
