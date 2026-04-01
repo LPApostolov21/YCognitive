@@ -54,7 +54,7 @@ def get_bot_response(conversation_history: list[dict], lang: str = "en") -> str:
     system_prompt = _build_system_prompt(lang)
     client = anthropic.Anthropic(api_key=Config.ANTHROPIC_API_KEY)
     response = client.messages.create(
-        model="claude-opus-4-5",
+        model="claude-haiku-4-5-20251001",
         max_tokens=512,
         system=system_prompt,
         messages=conversation_history,
